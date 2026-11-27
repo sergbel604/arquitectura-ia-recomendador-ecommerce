@@ -1,0 +1,30 @@
+# Core ML & Data
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+torch>=2.3.0
+onnx>=1.16.0
+onnxruntime>=1.18.0
+
+# APIs & Microservices
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.8.0
+httpx>=0.27.0
+python-dotenv>=1.0.1
+
+# Distributed Messaging & Cache
+pika>=1.3.2
+redis>=5.0.8
+
+# Dashboard & Visualization
+streamlit>=1.38.0
+plotly>=5.24.0
+matplotlib>=3.9.0
+
+# Testing & Load Testing
+pytest>=8.3.0
+locust>=2.31.0
+
+# AWS & SageMaker Deployment (via boto3)
+boto3>=1.35.0

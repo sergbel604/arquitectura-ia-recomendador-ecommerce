@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+*.crt
+
+# Large generated artifacts (keep metrics.json, exclude raw 500k csv if huge, or track small samples)
+data/raw/*.csv
+data/raw/*.parquet
+!data/sample_*.csv
+
+# Test & Load outputs
+.pytest_cache/
+reports/*.html
+reports/*.csv
+!reports/.gitkeep

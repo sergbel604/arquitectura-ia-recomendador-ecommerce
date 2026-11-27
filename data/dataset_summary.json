@@ -1,0 +1,6 @@
+{
+  "num_users": 10000,
+  "num_items": 2000,
+  "num_transactions": 500000,
+  "positive_rate": 0.5
+}

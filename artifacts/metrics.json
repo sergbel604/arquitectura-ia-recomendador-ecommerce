@@ -1,0 +1,79 @@
+{
+  "model_type": "Hybrid Two-Tower Neural Collaborative Filtering + Context MLP",
+  "framework": "PyTorch -> ONNX Runtime (CPU)",
+  "device_trained": "cpu",
+  "training_seconds": 65.95,
+  "dataset": {
+    "total_transactions": 500000,
+    "train_rows": 400000,
+    "test_rows": 100000,
+    "num_users": 10000,
+    "num_items": 2000,
+    "num_segments": 6,
+    "num_categories": 8
+  },
+  "hyperparameters": {
+    "epochs": 4,
+    "batch_size": 4096,
+    "learning_rate": 0.001,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "embedding_dim": 64,
+    "meta_dim": 16,
+    "mlp_hidden": [
+      128,
+      64,
+      1
+    ],
+    "dropout": 0.2,
+    "loss": "BCEWithLogitsLoss"
+  },
+  "classification_metrics": {
+    "accuracy": 0.8054,
+    "precision": 0.8093,
+    "recall": 0.7986,
+    "f1_score": 0.8039,
+    "roc_auc": 0.8885,
+    "confusion_matrix": [
+      [
+        40640,
+        9400
+      ],
+      [
+        10060,
+        39900
+      ]
+    ]
+  },
+  "ranking_metrics": {
+    "precision_at_5": 0.0033,
+    "recall_at_5": 0.0033,
+    "ndcg_at_5": 0.0033
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5678,
+      "val_accuracy": 0.7856,
+      "val_f1": 0.7891
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4376,
+      "val_accuracy": 0.8054,
+      "val_f1": 0.8039
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4106,
+      "val_accuracy": 0.8043,
+      "val_f1": 0.8035
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3852,
+      "val_accuracy": 0.7977,
+      "val_f1": 0.7955
+    }
+  ]
+}
